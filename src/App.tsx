@@ -780,7 +780,18 @@ export default function App() {
         className="px-6 py-4 text-xs flex flex-wrap items-center justify-between gap-3 border-t"
         style={{ borderColor: 'var(--shell-border)', color: 'var(--shell-muted)' }}
       >
-        <span>ChartDeck · 100% Offline</span>
+        <span>
+          ChartDeck · 100% Offline ·{' '}
+          <a
+            href="https://toolchest.pages.dev/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:underline font-medium"
+            style={{ color: 'var(--shell-accent)' }}
+          >
+            ToolChest
+          </a>
+        </span>
         <div className="flex items-center gap-4">
           <div className="relative">
             {smokeOpen && (
